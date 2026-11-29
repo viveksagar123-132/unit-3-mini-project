@@ -1,0 +1,16 @@
+SANJIVANI UNIVERSITY - STUDENT ACADEMIC REPORT
+Generated On: 2026-11-28 20:42:31
+Name: Vivek Sagar
+PRN: 2126UMLM1274 | Reg No: 1207 | DOB: 09 08 2008
+Department: AIML
+Email: e1@nomail.com
+Address: NLG
+Courses, Marks & Attendance:
+  1. Python | Marks: 95/100 | Attendance: 100%
+  2. IDS | Marks: 89/100 | Attendance: 98%
+  3. Maths | Marks: 88/100 | Attendance: 99%
+Highest Mark: 95
+Lowest Mark: 88
+Average Marks: 90.67
+Final Grade: A+
+Average Attendance: 99.0%

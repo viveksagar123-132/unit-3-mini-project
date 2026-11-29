@@ -1,0 +1,30 @@
+{
+    "2126UMLM1274": {
+        "identity": [
+            "2126UMLM1274",
+            "1207",
+            "09 08 2008"
+        ],
+        "name": "Vivek Sagar",
+        "department": "AIML",
+        "contact": {
+            "address": "NLG",
+            "email": "e1@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}

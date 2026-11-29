@@ -1,0 +1,5 @@
+Testing Report (v3)
+1. Module tests: Tested add, search, update, delete, grade boundaries, and alphabetical sorting.
+2. File tests: Added a record, saved via option 6, exited via option 9, restarted to confirm auto-load from students_data.json, and generated a report via option 5.
+3. Exception & boundary tests: Tested 0 and 100 boundary values, marks <0 or >100, text in marks, missing PRNs, and bad menu inputs.
+4. Integration test: Ran full add -> update -> report -> save -> exit -> restart -> search -> delete cycle.

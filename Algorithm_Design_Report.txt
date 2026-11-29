@@ -1,0 +1,8 @@
+Algorithm Design Report (v3)
+1. Add Student: Check PRN is non-empty and unique; check subjects/marks/attendance lengths match and values are 0-100; store record and rebuild sets.
+2. Search Student: Look up PRN; raise error if missing; compute averages and grade; print details.
+3. Update Student: Check PRN exists; check new marks/attendance counts and 0-100 range; update lists.
+4. Delete Student: Check PRN exists; remove entry; rebuild sets.
+5. Grade & Average: Average = sum(list)/len(list) or 0.0; >=90 A+, >=80 A, >=70 B, >=60 C, >=50 D, else F.
+6. Report Card: Verify PRN; get averages, grade, min, and max marks; write report_<PRN>.txt.
+7. Save & Load: Dump dict as JSON to students_data.json on save; check file exists, parse JSON, and rebuild sets on load.

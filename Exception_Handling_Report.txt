@@ -1,0 +1,6 @@
+Exception Handling Report (v3)
+1. Invalid marks/attendance or non-integers: Raises ValueError; caught in main() so the loop keeps running.
+2. Missing PRN in search/update/delete/report: Raises KeyError; caught cleanly with a message.
+3. Duplicate or empty PRN: Raises ValueError; caught cleanly.
+4. Missing students_data.json: Raises FileNotFoundError; handled on startup or load without crashing.
+5. Invalid menu choice: Prints a prompt asking for 1-9 and loops back.

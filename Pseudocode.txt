@@ -1,0 +1,28 @@
+FUNCTION calculate_average(vals):
+    IF vals empty: RETURN 0.0
+    RETURN round(SUM(vals) / LENGTH(vals), 2)
+FUNCTION calculate_grade(avg):
+    IF avg >= 90: RETURN "A+"
+    ELIF avg >= 80: RETURN "A"
+    ELIF avg >= 70: RETURN "B"
+    ELIF avg >= 60: RETURN "C"
+    ELIF avg >= 50: RETURN "D"
+    ELSE: RETURN "F"
+FUNCTION add_student(prn, ..., subjects, marks, attendance):
+    IF blank PRN OR prn IN db: RAISE ValueError
+    IF lengths mismatch OR empty: RAISE ValueError
+    FOR m IN marks: IF m < 0 OR m > 100: RAISE ValueError
+    FOR a IN attendance: IF a < 0 OR a > 100: RAISE ValueError
+    SAVE record IN db[prn] AND rebuild sets
+FUNCTION search_student(prn):
+    IF prn NOT IN db: RAISE KeyError
+    PRINT profile, subject breakdown, averages, grade
+FUNCTION generate_report(prn):
+    IF prn NOT IN db: RAISE KeyError
+    COMPUTE averages, grade, min, max
+    WRITE report_<PRN>.txt
+FUNCTION save_data():
+    WRITE JSON(db) TO students_data.json
+FUNCTION load_data():
+    IF students_data.json missing: RAISE FileNotFoundError
+    READ JSON INTO db AND rebuild sets
